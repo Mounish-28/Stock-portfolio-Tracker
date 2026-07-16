@@ -1,0 +1,7 @@
+Stock Portfolio Report
+=========================
+AAPL - Quantity: 5, Price: $180, Total: $900
+TSLA - Quantity: 2, Price: $250, Total: $500
+MSFT - Quantity: 1, Price: $420, Total: $420
+
+Total Investment Value = $1820
